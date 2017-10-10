@@ -1,1 +1,1 @@
-Welcome to the TypeScript wiki!
+ㅁㅁ
